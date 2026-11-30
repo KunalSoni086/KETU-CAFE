@@ -15,6 +15,7 @@ import a4 from '../assets/menu/a4.webp'
 import a5 from '../assets/menu/a5.png'
 import a6 from '../assets/menu/a6.webp'
 import a7 from '../assets/menu/a7.jpg'
+import a8 from '../assets/menu/a8.jpg'
 
 export const CATEGORIES = ['All', 'Rice Bowls', 'Sandwiches', 'Wraps & Rolls', 'Healthy Eating', 'Tea & Coffee', 'Espresso Based', 'Protein Shakes', 'Matcha']
 export const NOTES = {
@@ -47,7 +48,7 @@ export const MENU = [
   m('Wraps & Rolls', 'Egg Wrap', 119, 'Light, filling egg wrap.', { img: a5,kcal: '~205', protein: '~16 g' }),
   m('Wraps & Rolls', 'Chicken Wrap', 129, 'Lean chicken wrap with the highest protein in its range.', { img: a6,kcal: '~295', protein: '~36.5 g', badge: 'Bestseller' }),
   m('Wraps & Rolls', 'Paneer Wrap', 129, 'Paneer wrap, filling and flavourful.', { img: a7,kcal: '~380–385', protein: '~18–21.5 g', veg: true }),
-  m('Wraps & Rolls', 'Veggie Wrap', 89, 'Fresh vegetable wrap.', {kcal: '~160–165', protein: '~5–5.5 g', veg: true }),
+  m('Wraps & Rolls', 'Veggie Wrap', 89, 'Fresh vegetable wrap.', {img: a8,kcal: '~160–165', protein: '~5–5.5 g', veg: true }),
   m('Wraps & Rolls', 'Mushroom & Corn Wrap', 89, 'Mushroom and sweet corn wrap.', { kcal: '~170–175', protein: '~6–6.5 g', veg: true }),
   m('Healthy Eating', 'Fruit Salad', 89, 'Fresh seasonal fruit.', { kcal: '95–125', protein: '1.5 g', veg: true }),
   m('Healthy Eating', 'Peanut & Sprouts Salad', 79, 'Peanuts and sprouts, high in plant protein.', { kcal: '220–260', protein: '11–14 g', veg: true }),
