@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { @apply bg-ivory text-espresso font-sans antialiased overflow-x-hidden; }
+:focus-visible { outline: 2px solid #C5A16B; outline-offset: 3px; }
+.no-scrollbar::-webkit-scrollbar { display: none; } .no-scrollbar { scrollbar-width: none; }
+.u-link { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; }
+.u-link:hover, .u-link.on { background-size: 100% 1px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: .01ms !important; } }
