@@ -21,8 +21,8 @@ export default function MenuCard({ item, onAdd, wide }) {
         {(item.kcal || item.protein) && <p className="mt-3 text-xs text-velvet/70">{[item.kcal && `${item.kcal} kcal`, item.protein && `${item.protein} protein`].filter(Boolean).join('  |  ')}</p>}
         <div className="mt-auto flex items-end justify-between pt-6">
           <div><span className="font-serif text-3xl text-velvet">₹{item.price}</span><span className="ml-2 text-xs text-espresso/50">{item.cat}</span></div>
-          <motion.button whileTap={{ scale: .94 }} onClick={add} className={`flex items-center gap-2 px-4 py-2.5 text-sm transition ${done ? 'bg-gold text-wine' : 'bg-velvet text-ivory hover:bg-wine'}`}>
-            {done ? <><Check size={16} />Added</> : <><Plus size={16} />Add to Cart</>}</motion.button>
+          {/* <motion.button whileTap={{ scale: .94 }} onClick={add} className={`flex items-center gap-2 px-4 py-2.5 text-sm transition ${done ? 'bg-gold text-wine' : 'bg-velvet text-ivory hover:bg-wine'}`}>
+            {done ? <><Check size={16} />Added</> : <><Plus size={16} />Add to Cart</>}</motion.button> */}
         </div>
       </div>
     </motion.article>

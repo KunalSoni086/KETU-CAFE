@@ -18,7 +18,7 @@ export default function ChefSpecial({ onAdd }) {
           <h3 className="font-display text-2xl text-gold">{CHEF.name}</h3>
           <p className="mt-3 max-w-md font-serif text-xl text-cream/90">{CHEF.desc} {CHEF.kcal} kcal and {CHEF.protein} protein.</p>
           <p className="mt-6 font-serif text-5xl">₹{CHEF.price}</p>
-          <motion.button whileHover={{ y: -3 }} whileTap={{ scale: .97 }} onClick={() => onAdd(CHEF.id)} className="mt-8 bg-gold px-8 py-4 text-sm font-medium text-wine">Explore This Dish — Add to Cart</motion.button>
+          {/* <motion.button whileHover={{ y: -3 }} whileTap={{ scale: .97 }} onClick={() => onAdd(CHEF.id)} className="mt-8 bg-gold px-8 py-4 text-sm font-medium text-wine">Explore This Dish — Add to Cart</motion.button> */}
         </Reveal>
       </div>
     </section>
