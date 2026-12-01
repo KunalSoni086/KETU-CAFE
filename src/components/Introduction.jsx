@@ -9,7 +9,7 @@ export default function Introduction() {
         <Reveal><p className="font-serif text-lg italic text-gold">Good food for a healthy body</p>
           <h2 className="mt-3 font-display text-5xl text-velvet md:text-7xl">An Art of Taste.</h2>
           <div className="my-8 h-px w-24 bg-gold" /></Reveal>
-        <Reveal delay={.1}><p className="max-w-lg text-lg leading-relaxed text-espresso/80">VELVET serves rice bowls, scrambles, wraps, salads and a considered coffee bar. Every dish lists its calories and protein, so you know what you are eating. Wholesome flavours for a happy soul.</p>
+        <Reveal delay={.1}><p className="max-w-lg text-lg leading-relaxed text-espresso/80"><b>KETU CAFE</b> serves rice bowls, scrambles, wraps, salads and a considered coffee bar. Every dish lists its calories and protein, so you know what you are eating. Wholesome flavours for a happy soul.</p>
           <a href="#menu" className="u-link mt-8 inline-block pb-1 text-velvet">Discover Our Story</a></Reveal>
       </div>
       <Reveal delay={.15} className="md:col-span-6 md:col-start-7"><p className="font-display text-6xl text-velvet/15 md:text-8xl">Since the first bowl.</p></Reveal>
