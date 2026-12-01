@@ -2,15 +2,36 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import Plate from './Plate'
 import { CHEF } from '../data/menuData'
+
+import dishVideo from '../assets/menu/video/dish-video.mp4';
 const L = ['Where Every Bite', 'Tells a Story.']
 export default function Hero() {
   const { scrollY } = useScroll(), y = useTransform(scrollY, [0, 800], [0, 120]), y2 = useTransform(scrollY, [0, 800], [0, -60])
   return (
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden bg-wine text-ivory">
-      <motion.div style={{ y }} initial={{ clipPath: 'inset(100% 0 0 0)' }} animate={{ clipPath: 'inset(0% 0 0 0)' }} transition={{ duration: 1.4, ease: [.22, 1, .36, 1] }} className="absolute inset-y-0 right-0 w-full md:w-[48%]">
-        <Plate item={CHEF} className="h-full w-full opacity-60 md:opacity-100" size={140} />
-        <div className="absolute inset-0 bg-gradient-to-r from-wine via-wine/60 to-transparent" />
-      </motion.div>
+      <motion.div
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ duration: 1.5 }}
+    className="absolute inset-0"
+  >
+    <video
+  autoPlay
+  muted
+  loop
+  playsInline
+  preload="metadata"
+  className="absolute inset-0 h-full w-full object-cover opacity-60"
+>
+  <source src={dishVideo} type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+
+    {/* Dark Velvet Overlay */}
+    <div className="absolute inset-0 bg-gradient-to-r from-wine via-wine/70 to-wine/30" />
+
+    <div className="absolute inset-0 bg-wine/20" />
+  </motion.div>
       <motion.div style={{ y: y2 }} animate={{ rotate: 360 }} transition={{ duration: 80, repeat: Infinity, ease: 'linear' }} className="absolute right-[8%] top-[18%] hidden h-44 w-44 rounded-full border border-dashed border-gold/50 md:block" />
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-24 pt-32 md:px-10">
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .4 }} className="mb-6 flex items-center gap-3 text-xs tracking-[.3em] text-gold"><span className="h-px w-12 bg-gold" />BOWLS · WRAPS · COFFEE</motion.p>

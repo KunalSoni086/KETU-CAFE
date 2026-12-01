@@ -46,7 +46,7 @@ export default function MenuGrid({ onAdd }) {
   return (
     <section
       id="menu"
-      className="bg-cream px-3 py-16 sm:px-5 sm:py-24 md:px-10 md:py-32"
+      className="bg-cream px-3 py-16 sm:px-5 sm:py-24 md:px-10 md:py-22"
     >
       <div className="mx-auto max-w-7xl">
 
