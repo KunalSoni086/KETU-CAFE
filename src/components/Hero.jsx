@@ -3,7 +3,7 @@ import { ChevronDown } from 'lucide-react'
 import Plate from './Plate'
 import { CHEF } from '../data/menuData'
 
-import dishVideo from '../assets/menu/video/dish-video.mp4';
+import dishVideo from '../assets/menu/video/video-1.mp4';
 const L = ['Where Every Bite', 'Tells a Story.']
 export default function Hero() {
   const { scrollY } = useScroll(), y = useTransform(scrollY, [0, 800], [0, 120]), y2 = useTransform(scrollY, [0, 800], [0, -60])

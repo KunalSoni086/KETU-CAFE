@@ -2,11 +2,26 @@ import Reveal from './Reveal'
 import Plate from './Plate'
 import { byId } from '../data/menuData'
 import AnnouncementTicker from './AnnouncementTicker'
+import video2 from '../assets/menu/video/video-2.mp4'
+
+
 export default function Introduction() {
   return (
     <>
     <section id="story" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 md:grid-cols-12 md:px-10 md:py-36">
-      <Reveal className="md:col-span-5 md:row-span-2"><Plate item={byId('paneer-rice-bowl')} className="aspect-[4/5] w-full" size={110} /></Reveal>
+      <Reveal className="md:col-span-5 md:row-span-2">
+        <div className="aspect-[4/5] w-full overflow-hidden">
+          <video
+            src={video2}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            className="h-full w-full object-cover"
+          />
+        </div>
+      </Reveal>
       <div className="md:col-span-6 md:col-start-7 md:pt-16">
         <Reveal><p className="font-serif text-lg italic text-gold">Good food for a healthy body</p>
           <h2 className="mt-3 font-display text-5xl text-velvet md:text-7xl">An Art of Taste.</h2>
