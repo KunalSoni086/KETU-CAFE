@@ -35,6 +35,7 @@ import MenuCategories from './MenuCategories'
 import MenuCard from './MenuCard'
 import Reveal from './Reveal'
 import { MENU, NOTES } from '../data/menuData'
+import AnnouncementTicker from './AnnouncementTicker'
 
 export default function MenuGrid({ onAdd }) {
   const [cat, setCat] = useState('All')
@@ -48,6 +49,7 @@ export default function MenuGrid({ onAdd }) {
       id="menu"
       className="bg-cream px-3 py-16 sm:px-5 sm:py-24 md:px-10 md:py-32"
     >
+      <AnnouncementTicker />
       <div className="mx-auto max-w-7xl">
 
         <Reveal>

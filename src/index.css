@@ -6,3 +6,40 @@ body { @apply bg-ivory text-espresso font-sans antialiased overflow-x-hidden; }
 .u-link { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; }
 .u-link:hover, .u-link.on { background-size: 100% 1px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: .01ms !important; } }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes cafe-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-cafe-marquee {
+  animation: cafe-marquee 28s linear infinite;
+}
+
+.animate-cafe-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cafe-marquee {
+    animation: none;
+  }
+}

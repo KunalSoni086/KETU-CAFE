@@ -17,6 +17,28 @@ import a6 from '../assets/menu/a6.webp'
 import a7 from '../assets/menu/a7.jpg'
 import a8 from '../assets/menu/a8.jpg'
 
+import a9 from '../assets/menu/m1.jpg'
+import a10 from '../assets/menu/m2.jpg'
+import a11 from '../assets/menu/m3.jpg'
+import a12 from '../assets/menu/m4.webp'
+
+import a13 from '../assets/menu/m5.webp'
+import a14 from '../assets/menu/m6.jpg'
+import a15 from '../assets/menu/m7.webp'
+import a16 from '../assets/menu/m8.webp'
+
+
+
+import a17 from '../assets/menu/m9.png'
+import a18 from '../assets/menu/m10.webp'
+import a19 from '../assets/menu/m11.png'
+import a20 from '../assets/menu/m12.jpg'
+import a21 from '../assets/menu/m13.jpg'
+import a22 from '../assets/menu/m14.webp'
+import a23 from '../assets/menu/m15.webp'
+import a24 from '../assets/menu/m16.webp'
+import a25 from '../assets/menu/m17.jpg'
+
 export const CATEGORIES = ['All', 'Rice Bowls', 'Sandwiches', 'Wraps & Rolls', 'Healthy Eating', 'Tea & Coffee', 'Espresso Based', 'Protein Shakes', 'Matcha']
 export const NOTES = {
   'Espresso Based': 'Flavoured cappuccino & latte (Irish, Tiramisu, Hazelnut, Caramel): +₹20 add-on.',
@@ -49,24 +71,24 @@ export const MENU = [
   m('Wraps & Rolls', 'Chicken Wrap', 129, 'Lean chicken wrap with the highest protein in its range.', { img: a6,kcal: '~295', protein: '~36.5 g', badge: 'Bestseller' }),
   m('Wraps & Rolls', 'Paneer Wrap', 129, 'Paneer wrap, filling and flavourful.', { img: a7,kcal: '~380–385', protein: '~18–21.5 g', veg: true }),
   m('Wraps & Rolls', 'Veggie Wrap', 89, 'Fresh vegetable wrap.', {img: a8,kcal: '~160–165', protein: '~5–5.5 g', veg: true }),
-  m('Wraps & Rolls', 'Mushroom & Corn Wrap', 89, 'Mushroom and sweet corn wrap.', { kcal: '~170–175', protein: '~6–6.5 g', veg: true }),
-  m('Healthy Eating', 'Fruit Salad', 89, 'Fresh seasonal fruit.', { kcal: '95–125', protein: '1.5 g', veg: true }),
-  m('Healthy Eating', 'Peanut & Sprouts Salad', 79, 'Peanuts and sprouts, high in plant protein.', { kcal: '220–260', protein: '11–14 g', veg: true }),
-  m('Healthy Eating', 'Exotic Veggie & Sprouts', 89, 'Exotic vegetables tossed with sprouts.', { kcal: '170–210', protein: '8–11 g', veg: true }),
-  m('Tea & Coffee', 'Green Tea', 39, 'A refreshing, classic cup.', { veg: true }),
-  m('Tea & Coffee', 'Lemon Tea', 29, 'Light and bright.', { veg: true }),
-  m('Tea & Coffee', 'Black Coffee - Instant', 19, 'Simple black coffee.', { veg: true }),
-  m('Espresso Based', 'Espresso', 59, 'Rich, bold and perfectly brewed.', { veg: true }),
-  m('Espresso Based', 'Americano (hot / ice)', 99, 'Espresso with water, served hot or iced.', { veg: true }),
-  m('Espresso Based', 'Cappuccino', 99, 'Espresso with steamed milk and foam.', { veg: true, badge: 'Bestseller' }),
-  m('Espresso Based', 'Cafe Latte', 109, 'Smooth espresso with steamed milk.', { veg: true }),
-  m('Protein Shakes', 'Banana Protein Shake', 69, 'Fuel your body with goodness.', { veg: true }),
-  m('Protein Shakes', 'Strawberry Protein Shake', 89, 'Strawberry protein shake.', { veg: true }),
-  m('Protein Shakes', 'Whey Protein (1 Scoop)', 169, 'One scoop of whey protein.', { veg: true }),
-  m('Protein Shakes', 'Peanut Protein Shake', 79, 'Peanut protein shake.', { veg: true }),
-  m('Protein Shakes', 'Oats Protein Shake', 89, 'Oats protein shake.', { veg: true }),
-  m('Matcha', 'Matcha Iced Latte', 99, 'Smooth, energizing and nourishing.', { veg: true }),
-  m('Matcha', 'Iced Matcha Protein', 139, 'Matcha with a protein boost.', { veg: true, badge: "Chef's Special" })
+  m('Wraps & Rolls', 'Mushroom & Corn Wrap', 89, 'Mushroom and sweet corn wrap.', {img: a9, kcal: '~170–175', protein: '~6–6.5 g', veg: true }),
+  m('Healthy Eating', 'Fruit Salad', 89, 'Fresh seasonal fruit.', {img: a10, kcal: '95–125', protein: '1.5 g', veg: true }),
+  m('Healthy Eating', 'Peanut & Sprouts Salad', 79, 'Peanuts and sprouts, high in plant protein.', {img: a11, kcal: '220–260', protein: '11–14 g', veg: true }),
+  m('Healthy Eating', 'Exotic Veggie & Sprouts', 89, 'Exotic vegetables tossed with sprouts.', {img: a12, kcal: '170–210', protein: '8–11 g', veg: true }),
+  m('Tea & Coffee', 'Green Tea', 39, 'A refreshing, classic cup.', { img: a13, veg: true }),
+  m('Tea & Coffee', 'Lemon Tea', 29, 'Light and bright.', { img: a14, veg: true }),
+  m('Tea & Coffee', 'Black Coffee - Instant', 19, 'Simple black coffee.', { img: a15, veg: true }),
+  m('Espresso Based', 'Espresso', 59, 'Rich, bold and perfectly brewed.', { img: a16, veg: true }),
+  m('Espresso Based', 'Americano (hot / ice)', 99, 'Espresso with water, served hot or iced.', {img: a17,  veg: true }),
+  m('Espresso Based', 'Cappuccino', 99, 'Espresso with steamed milk and foam.', {img: a18,  veg: true, badge: 'Bestseller' }),
+  m('Espresso Based', 'Cafe Latte', 109, 'Smooth espresso with steamed milk.', {img: a19,  veg: true }),
+  m('Protein Shakes', 'Banana Protein Shake', 69, 'Fuel your body with goodness.', { img: a20, veg: true }),
+  m('Protein Shakes', 'Strawberry Protein Shake', 89, 'Strawberry protein shake.', { img: a21, veg: true }),
+  // m('Protein Shakes', 'Whey Protein (1 Scoop)', 169, 'One scoop of whey protein.', { veg: true }),
+  m('Protein Shakes', 'Peanut Protein Shake', 79, 'Peanut protein shake.', { img: a22, veg: true }),
+  m('Protein Shakes', 'Oats Protein Shake', 89, 'Oats protein shake.', { img: a23, veg: true }),
+  m('Matcha', 'Matcha Iced Latte', 99, 'Smooth, energizing and nourishing.', { img: a24, veg: true }),
+  m('Matcha', 'Iced Matcha Protein', 139, 'Matcha with a protein boost.', { img: a25, veg: true, badge: "Chef's Special" })
 ]
 export const byId = id => MENU.find(i => i.id === id)
 export const SIGNATURE = ['chicken-egg-rice-bowl', 'paneer-rice-bowl', 'iced-matcha-protein', 'paneer-spinach-scramble'].map(byId)
