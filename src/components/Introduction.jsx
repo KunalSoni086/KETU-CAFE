@@ -1,8 +1,10 @@
 import Reveal from './Reveal'
 import Plate from './Plate'
 import { byId } from '../data/menuData'
+import AnnouncementTicker from './AnnouncementTicker'
 export default function Introduction() {
   return (
+    <>
     <section id="story" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 md:grid-cols-12 md:px-10 md:py-36">
       <Reveal className="md:col-span-5 md:row-span-2"><Plate item={byId('paneer-rice-bowl')} className="aspect-[4/5] w-full" size={110} /></Reveal>
       <div className="md:col-span-6 md:col-start-7 md:pt-16">
@@ -13,6 +15,10 @@ export default function Introduction() {
           <a href="#menu" className="u-link mt-8 inline-block pb-1 text-velvet">Discover Our Story</a></Reveal>
       </div>
       <Reveal delay={.15} className="md:col-span-6 md:col-start-7"><p className="font-display text-6xl text-velvet/15 md:text-8xl">Since the first bowl.</p></Reveal>
+    
     </section>
+
+    <AnnouncementTicker />
+    </>
   )
 }
