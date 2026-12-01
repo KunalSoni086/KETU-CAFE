@@ -43,7 +43,7 @@ export const CATEGORIES = ['All', 'Rice Bowls', 'Sandwiches', 'Wraps & Rolls', '
 export const NOTES = {
   'Espresso Based': 'Flavoured cappuccino & latte (Irish, Tiramisu, Hazelnut, Caramel): +₹20 add-on.',
   'Tea & Coffee': 'Serving size: hot beverages 200 ml · cold beverages 350 ml.',
-  'Protein Shakes': 'Serving size: cold beverages 350 ml.', Matcha: 'Serving size: cold beverages 350 ml.'
+  'Protein Shakes': 'Serving size: 350 ml. Whey protein: 1 scoop available as a ₹120 add-on.', Matcha: 'Serving size: cold beverages 350 ml.'
 }
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 const m = (cat, name, price, desc, o = {}) => ({
