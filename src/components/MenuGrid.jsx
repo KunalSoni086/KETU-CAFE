@@ -52,12 +52,12 @@ export default function MenuGrid({ onAdd }) {
 
         <Reveal>
           <h2 className="font-display text-4xl sm:text-5xl text-velvet md:text-7xl">
-            The Menu
+            Our Menu
           </h2>
 
-          <p className="mt-3 sm:mt-4 max-w-xl font-serif text-base sm:text-xl text-espresso/80">
+          {/* <p className="mt-3 sm:mt-4 max-w-xl font-serif text-base sm:text-xl text-espresso/80">
             Calories and protein are approximate and shown where listed on the menu. Prices in ₹.
-          </p>
+          </p> */}
         </Reveal>
 
         <div className="my-7 sm:my-10 border-y border-gold/50 py-3">
