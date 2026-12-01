@@ -55,7 +55,7 @@ export default function Plate({
   // Show food image if available
   if (item.img) {
     return (
-      <div className={`relative overflow-hidden ${className}`}>
+      <div className={`relative rounded-2xl overflow-hidden ${className}`}>
         <img
           src={item.img}
           alt={item.name}

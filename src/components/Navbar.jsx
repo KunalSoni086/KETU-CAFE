@@ -64,8 +64,6 @@
 
 
 
-
-
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
@@ -83,7 +81,6 @@ export default function Navbar({ count, onCart }) {
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState('home')
 
-  // Scroll and active section detection
   useEffect(() => {
     const handleScroll = () => {
       setSolid(window.scrollY > 60)
@@ -119,14 +116,17 @@ export default function Navbar({ count, onCart }) {
     }
   }, [])
 
-  // Lock body scroll and handle Escape key
+  // Lock background scrolling when mobile menu opens
   useEffect(() => {
     if (!open) return
 
     const previousOverflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
+    const previousTouchAction = document.body.style.touchAction
 
-    const handleEscape = (event) => {
+    document.body.style.overflow = 'hidden'
+    document.body.style.touchAction = 'none'
+
+    const handleEscape = event => {
       if (event.key === 'Escape') {
         setOpen(false)
       }
@@ -136,11 +136,12 @@ export default function Navbar({ count, onCart }) {
 
     return () => {
       document.body.style.overflow = previousOverflow
+      document.body.style.touchAction = previousTouchAction
       window.removeEventListener('keydown', handleEscape)
     }
   }, [open])
 
-  // Close menu when switching to desktop
+  // Close menu on desktop
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth >= 768) {
@@ -155,9 +156,7 @@ export default function Navbar({ count, onCart }) {
     }
   }, [])
 
-  const closeMenu = () => {
-    setOpen(false)
-  }
+  const closeMenu = () => setOpen(false)
 
   const text = solid || open ? 'text-velvet' : 'text-ivory'
 
@@ -174,7 +173,6 @@ export default function Navbar({ count, onCart }) {
         <nav
           className={`mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between px-4 sm:px-5 md:px-10 ${text}`}
         >
-
           {/* Logo */}
           <a
             href="#home"
@@ -226,7 +224,6 @@ export default function Navbar({ count, onCart }) {
               </motion.span>
             </AnimatePresence>
           </button>
-
         </nav>
       </header>
 
@@ -255,9 +252,8 @@ export default function Navbar({ count, onCart }) {
                 duration: 0.35,
                 ease: [0.22, 1, 0.36, 1]
               }}
-              className="fixed inset-y-0 right-0 z-50 flex h-[100dvh] w-[85%] max-w-sm flex-col overflow-y-auto bg-wine px-7 pb-10 pt-24 text-ivory shadow-2xl md:hidden"
+              className="fixed inset-0 z-50 flex h-[100dvh] w-full flex-col overflow-hidden bg-wine px-7 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(5rem,env(safe-area-inset-top))] text-ivory sm:left-auto sm:right-0 sm:w-[85%] sm:max-w-sm md:hidden"
             >
-
               {/* Close Button */}
               <button
                 type="button"
@@ -269,12 +265,12 @@ export default function Navbar({ count, onCart }) {
               </button>
 
               {/* Menu Label */}
-              <p className="mb-8 text-xs uppercase tracking-[0.35em] text-gold">
+              <p className="mb-5 text-xs uppercase tracking-[0.35em] text-gold">
                 Explore Ketu Cafe
               </p>
 
               {/* Navigation Links */}
-              <ul className="space-y-7 font-display text-3xl">
+              <ul className="space-y-5 font-display text-3xl sm:space-y-7">
                 {LINKS.map(([id, label], i) => (
                   <motion.li
                     key={id}
@@ -300,7 +296,7 @@ export default function Navbar({ count, onCart }) {
               </ul>
 
               {/* Footer */}
-              <div className="mt-auto border-t border-gold/30 pt-6">
+              <div className="mt-auto shrink-0 border-t border-gold/30 pt-5">
                 <p className="font-display text-2xl text-gold">
                   KETU CAFE.
                 </p>
@@ -308,7 +304,6 @@ export default function Navbar({ count, onCart }) {
                   GOOD FOOD. GOOD MOOD.
                 </p>
               </div>
-
             </motion.aside>
           </>
         )}

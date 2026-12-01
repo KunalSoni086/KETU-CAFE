@@ -10,29 +10,29 @@ export default function Hero() {
   return (
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden bg-wine text-ivory">
       <motion.div
-    initial={{ opacity: 0 }}
-    animate={{ opacity: 1 }}
-    transition={{ duration: 1.5 }}
-    className="absolute inset-0"
-  >
-    <video
-  autoPlay
-  muted
-  loop
-  playsInline
-  preload="metadata"
-  className="absolute inset-0 h-full w-full object-cover opacity-60"
->
-  <source src={dishVideo} type="video/mp4" />
-  Your browser does not support the video tag.
-</video>
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1.5 }}
+        className="absolute inset-0"
+      >
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          className="absolute inset-0 h-full w-full object-cover opacity-60"
+        >
+          <source src={dishVideo} type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
-    {/* Dark Velvet Overlay */}
-    <div className="absolute inset-0 bg-gradient-to-r from-wine via-wine/70 to-wine/30" />
+        {/* Dark Velvet Overlay */}
+        {/* <div className="absolute inset-0 bg-gradient-to-r from-wine via-wine/70 to-wine/30" /> */}
 
-    <div className="absolute inset-0 bg-wine/20" />
-  </motion.div>
-      <motion.div style={{ y: y2 }} animate={{ rotate: 360 }} transition={{ duration: 80, repeat: Infinity, ease: 'linear' }} className="absolute right-[8%] top-[18%] hidden h-44 w-44 rounded-full border border-dashed border-gold/50 md:block" />
+        <div className="absolute inset-0 bg-wine/20" />
+      </motion.div>
+      {/* <motion.div style={{ y: y2 }} animate={{ rotate: 360 }} transition={{ duration: 80, repeat: Infinity, ease: 'linear' }} className="absolute right-[8%] top-[18%] hidden h-44 w-44 rounded-full border border-dashed border-gold/50 md:block" /> */}
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-24 pt-32 md:px-10">
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .4 }} className="mb-6 flex items-center gap-3 text-xs tracking-[.3em] text-gold"><span className="h-px w-12 bg-gold" />BOWLS · WRAPS · COFFEE</motion.p>
         <h1 className="font-display text-[clamp(2.8rem,8.5vw,7.5rem)] leading-[1.02]">
