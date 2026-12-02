@@ -23,9 +23,17 @@
 
 
 
-import { Instagram, Facebook, Twitter, Mail, MapPin, Phone } from 'lucide-react'
-import logo from '../assets/Ketu-Light-logo.jpeg';
+import {
+  Instagram,
+  Facebook,
+  Twitter,
+  Mail,
+  MapPin,
+  Phone,
+  Code2
+} from 'lucide-react'
 
+import logo from '../assets/Ketu-Light-logo.jpeg'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -35,7 +43,6 @@ export default function Footer() {
     ['story', 'Our Story'],
     ['menu', 'Menu'],
     ['specials', 'Specials'],
-    // ['contact', 'Contact'],
   ]
 
   const socialLinks = [Instagram, Facebook, Twitter]
@@ -54,7 +61,7 @@ export default function Footer() {
             <a href="#home" className="flex items-center">
               <img
                 src={logo}
-                alt="VELVET Logo"
+                alt="KETU CAFE Logo"
                 className="h-32 w-auto object-contain"
               />
             </a>
@@ -64,6 +71,7 @@ export default function Footer() {
               Bowls, wraps, scrambles and coffee.
             </p>
 
+            {/* Social Links */}
             <div className="mt-6 flex items-center gap-3">
               {socialLinks.map((Icon, index) => (
                 <a
@@ -112,7 +120,10 @@ export default function Footer() {
 
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="mt-0.5 shrink-0 text-gold" />
-                <span>The RK Fitness, 2nd Floor Chauhan State,  GE Road Supela Bhilai</span>
+                <span>
+                  The RK Fitness, 2nd Floor Chauhan State,
+                  GE Road Supela Bhilai
+                </span>
               </li>
 
               <li className="flex items-center gap-3">
@@ -125,7 +136,7 @@ export default function Footer() {
               <li className="flex items-center gap-3">
                 <Mail size={18} className="shrink-0 text-gold" />
                 <a
-                  href="mailto:hello@velvet.example"
+                  href="mailto:ketucafe@gmail.com"
                   className="break-all hover:text-gold"
                 >
                   ketucafe@gmail.com
@@ -135,7 +146,6 @@ export default function Footer() {
               <li className="pt-1 text-cream/60">
                 Morning 7 AM – 12 PM, Evening 4 PM – 9 PM
               </li>
-              
 
             </ul>
           </div>
@@ -151,6 +161,31 @@ export default function Footer() {
 
           <p className="font-display text-sm tracking-widest text-gold/70">
             MADE WITH LOVE.
+          </p>
+
+        </div>
+
+        {/* Developer Credit */}
+        <div className="mt-6 border-t border-gold/10 pt-5 text-center">
+
+          <a
+            href="mailto:greencodegraphics@gmail.com?subject=Website%20Enquiry"
+            className="group inline-flex flex-wrap items-center justify-center gap-2 text-xs tracking-wide text-cream/50 transition-colors duration-300 hover:text-gold"
+          >
+            <Code2
+              size={14}
+              className="text-gold/70 transition-transform duration-300 group-hover:rotate-12"
+            />
+
+            <span>Designed & Managed by</span>
+
+            <span className="font-semibold tracking-wider text-gold/80 transition-colors duration-300 group-hover:text-gold">
+              GreenCode Graphix
+            </span>
+          </a>
+
+          <p className="mt-2 text-[10px] tracking-wider text-cream/30">
+            For website enquiries: greencodegraphics@gmail.com
           </p>
 
         </div>

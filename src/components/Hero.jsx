@@ -103,16 +103,16 @@ export default function Hero() {
           loop
           playsInline
           preload="metadata"
-          className="absolute inset-0 h-full w-full object-cover opacity-60"
+          className="absolute inset-0 h-full w-full object-cover opacity-70"
         >
           <source src={dishVideo} type="video/mp4" />
           Your browser does not support the video tag.
         </motion.video>
 
         {/* Dark Overlay for Readability */}
-        <div className="absolute inset-0 bg-gradient-to-r from-wine/85 via-wine/55 to-wine/20" />
+        {/* <div className="absolute inset-0 bg-gradient-to-r from-wine/85 via-wine/55 to-wine/20" /> */}
 
-        <div className="absolute inset-0 bg-black/10" />
+        {/* <div className="absolute inset-0 bg-black/10" /> */}
       </motion.div>
 
       {/* Hero Content */}
