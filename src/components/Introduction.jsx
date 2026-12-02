@@ -81,7 +81,8 @@ export default function Introduction() {
 
         {/* Video */}
         <Reveal className="md:col-span-5 md:row-span-2">
-          <div className="aspect-[4/5] w-full overflow-hidden">
+          {/* <div className="aspect-[4/5] w-full overflow-hidden"> */}
+          <div className="h-[550px] w-full overflow-hidden md:h-[750px] lg:h-[850px]">
             <video
               src={video2}
               autoPlay
