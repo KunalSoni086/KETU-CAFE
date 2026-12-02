@@ -185,7 +185,7 @@ export default function Footer() {
           </a>
 
           <p className="mt-2 text-[10px] tracking-wider text-cream/30">
-            For website enquiries: greencodegraphics@gmail.com
+            For any Enquiries: greencodegraphixtechnologies@gmail.com
           </p>
 
         </div>
