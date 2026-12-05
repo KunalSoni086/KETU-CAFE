@@ -126,7 +126,7 @@ export default function Hero() {
           className="mb-6 flex items-center gap-3 text-[10px] tracking-[0.3em] text-gold sm:text-xs"
         >
           <span className="h-px w-12 bg-gold" />
-          We FRESH FOOD · FITNESS · GOOD ENERGY
+          FRESH FOOD · FITNESS · GOOD ENERGY
         </motion.p>
 
         {/* Main Heading */}
